@@ -1,0 +1,5 @@
+add_executable(test_calib test_calib.cpp)
+target_link_libraries(test_calib PRIVATE fox_calib opencv_calib3d GTest::gtest_main)
+target_include_directories(test_calib PRIVATE "${JM_THIRD_PARTY}")
+target_compile_definitions(test_calib PRIVATE JM_FIXTURES_DIR="${CMAKE_SOURCE_DIR}/fixtures")
+gtest_discover_tests(test_calib)

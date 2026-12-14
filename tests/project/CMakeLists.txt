@@ -1,0 +1,5 @@
+add_executable(test_project test_project.cpp)
+target_link_libraries(test_project PRIVATE fox_project GTest::gtest_main)
+target_include_directories(test_project SYSTEM PRIVATE "${JM_THIRD_PARTY}")
+target_compile_definitions(test_project PRIVATE JM_TEST_TMP_DIR="${CMAKE_BINARY_DIR}/test-tmp/project")
+gtest_discover_tests(test_project DISCOVERY_TIMEOUT 60)

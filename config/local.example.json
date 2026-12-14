@@ -1,0 +1,5 @@
+{
+  "vendor": {
+    "calibSignKey": "<vendor calibration sign key, see re/notes/calibration_download.md>"
+  }
+}

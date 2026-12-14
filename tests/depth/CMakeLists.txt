@@ -1,0 +1,5 @@
+add_executable(test_depth test_depth.cpp)
+target_link_libraries(test_depth PRIVATE fox_depth opencv_imgcodecs opencv_imgproc GTest::gtest_main)
+target_include_directories(test_depth PRIVATE "${JM_THIRD_PARTY}")
+target_compile_definitions(test_depth PRIVATE JM_FIXTURES_DIR="${CMAKE_SOURCE_DIR}/fixtures")
+gtest_discover_tests(test_depth DISCOVERY_TIMEOUT 60)

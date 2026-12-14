@@ -1,0 +1,6 @@
+/build/
+/build-*/
+/third_party/
+/config/local.json
+/config/settings.json
+/fixtures/private/

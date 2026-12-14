@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=FoxScan Linux
+Comment=3D scanning with the 3DMakerpro Fox scanner
+Exec=fox-studio
+Icon=foxscan-linux
+Categories=Graphics;3DGraphics;
+Terminal=false

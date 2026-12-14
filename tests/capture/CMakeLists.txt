@@ -1,0 +1,3 @@
+add_executable(test_capture test_capture.cpp)
+target_link_libraries(test_capture PRIVATE fox_capture opencv_imgcodecs opencv_imgproc GTest::gtest_main)
+gtest_discover_tests(test_capture)
