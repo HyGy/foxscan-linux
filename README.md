@@ -1,11 +1,29 @@
 # foxscan-linux
 
+![fox-studio in edit mode: three aligned turntable scans of a frog, with the processing panel](screenshot.png)
+
 A native Linux client for the 3DMakerPro **Fox** 3D scanner, which officially supports only Windows and macOS.
 `fox-studio` scans with the Fox on Linux: live capture and depth, real-time fusion with a live 3D view, hand and turntable
 scanning, multi-scan alignment, meshing, processing and export (PLY / STL / OBJ / ASC). Interface languages: English and
 Hungarian.
 
-This is an independent project, not affiliated with or endorsed by the scanner's manufacturer. Work in progress.
+This is an independent project, not affiliated with or endorsed by the scanner's manufacturer.
+
+## Current state
+A hobby project in an early, experimental state. It works for the author with one Fox scanner on Ubuntu 24.04; nobody
+else has tried it yet. Releases appear whenever something usable is ready, and **it may never be continued**: use it as
+it is.
+
+Works (tried with a real scanner):
+- live scanning by hand and on a manual (non-motorised) turntable, the table plane is detected and removed
+- several scans in one project, automatic and manual alignment
+- fusion into a mesh, processing (noise and floating-part removal, simplify, mesh denoise), export
+- project save / load, calibration import, English and Hungarian interface
+
+Known gaps:
+- no colour / texture scanning
+- the mesh surface can be noisy on some objects; the mesh level is adjustable in the export settings
+- some features were only tested by the automatic tests, not by hand
 
 ## Download and run
 Get the AppImage from [Releases](../../releases), then:
