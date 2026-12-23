@@ -1,6 +1,8 @@
 # foxscan-linux
 
-![fox-studio in edit mode: three aligned turntable scans of a frog, with the processing panel](screenshot.png)
+![fox-studio in edit mode: mesh of a crocheted teddy bear, with the processing panel](screenshot.png)
+
+*Crocheted teddy bear: one quick handheld scan from the front (85 frames), meshed in the app. No hole filling or smoothing.*
 
 A native Linux client for the 3DMakerPro **Fox** 3D scanner, which officially supports only Windows and macOS.
 `fox-studio` scans with the Fox on Linux: live capture and depth, real-time fusion with a live 3D view, hand and turntable
